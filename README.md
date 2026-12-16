@@ -19,7 +19,7 @@ Install dependencies
 
 ```bash
 # clone project
-git clone https://github.com/k-jihoon/tutorial-diffusion-models
+git clone https://github.com/jihoonkr/tutorial-diffusion-models
 cd tutorial-diffusion-models
 
 # [OPTIONAL] create conda environment
